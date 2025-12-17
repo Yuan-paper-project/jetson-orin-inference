@@ -1,20 +1,3 @@
-#!/usr/bin/env python3
-#
-# Example for vision/language model inference on continuous video streams
-# by keeping a rolling history of the past N frames (--max-images=N)
-#
-# You can run it on video files or devices like this:
-#
-#    python3 -m nano_llm.vision.video \
-#      --model Efficient-Large-Model/VILA1.5-3b \
-#      --max-images 8 \
-#      --max-new-tokens 48 \
-#      --video-input /data/my_video.mp4 \
-#      --video-output /data/my_output.mp4 \
-#      --prompt 'What changes occurred in the video?'
-#
-# The model should have been trained to understand video sequences (like VILA-1.5)
-#
 import time
 import logging
 import os
@@ -31,12 +14,13 @@ prompts = ['Describe what is happening in the video.']
 
 
 model = NanoLLM.from_pretrained(
-    model = "Efficient-Large-Model/VILA1.5-3b" 
+    model = "Efficient-Large-Model/VILA-2.7b" # or use "Efficient-Large-Model/VILA1.5-3b"
 )
 
 assert(model.has_vision)
 chat_history = ChatHistory(model, system_prompt = "Do not answer by listing")
 chat_history.append(role='user', text='What is 2+2?')
+logging.info(f"Warmup response:  '{model.generate(chat_history.embed_chat()[0], streaming=False)}'".replace('\n','\\n'))
 chat_history.reset()
 
 
@@ -60,7 +44,7 @@ for root, dirs, files in os.walk(input_dir):
             except:
                 print("End of stream")       
             
-        video_source = VideoSource(video_input, cuda_stream=0)
+        video_source = VideoSource(video_input, cuda_stream = 0)
         video_source.add(on_video, threaded=False)
         video_source.start()
 
@@ -79,15 +63,18 @@ for root, dirs, files in os.walk(input_dir):
                 embedding, _ = chat_history.embed_chat()
                 
                 print('>>', prompt)
-                
+                start_time = time.time()
                 reply = model.generate(
                     embedding,
                     kv_cache=chat_history.kv_cache,
-                    max_new_tokens=48,
-                    # repetition_penalty=args.repetition_penalty,
-                    # temperature=args.temperature,
-                    # top_p=args.top_p,
+                    max_new_tokens=128,
+                    # repetition_penalty=50.0,
+                    temperature=0.7,
+                    top_p=0.95,
                 )
+
+                end_time = time.time()
+                inference_time = end_time - start_time
                 output_text = ''
                 for token in reply:
                     if token != '</s>':
@@ -109,11 +96,15 @@ for root, dirs, files in os.walk(input_dir):
                 
             if video_source.eos:
                 video_source.stream.Close()
+                print("Writing results to output text ------------------------------------------------------------------------------")
+                output_dir = '/VLM/output/'
+                output_file = output_dir + 'output_video.txt'
+                with open(output_file, 'a') as f:
+                    for output_generated in output:
+                        f.write(f"Output for video {filename} \n")
+                        f.write(output_generated + "\n")
+                        f.write(f"Inference time (s): {inference_time} \n")
+                output = []
                 break
 
-print("Writing results to output text ------------------------------------------------------------------------------")
-output_dir = '/VLM/output/'
-output_file = output_dir + 'output.txt'
-with open(output_file, 'w') as f:
-    for output_generated in output:
-        f.write(output_generated)
+

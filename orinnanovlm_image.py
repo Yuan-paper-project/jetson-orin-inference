@@ -25,10 +25,6 @@ model = NanoLLM.from_pretrained(
 assert(model.has_vision)
 
 chat_history = ChatHistory(model)
-
-# video_input: str= 'images/*.jpg'                                                                         #'/dev/video0'
-# video_source = VideoSource(video_input, cuda_stream=0, return_copy=False)
-
  
 output = []
 for root, dirs, files in os.walk(input_dir):
@@ -55,9 +51,10 @@ for root, dirs, files in os.walk(input_dir):
         output.append(output_text)
         print(output_text)
         chat_history.reset()
-        
+
+print("Writing results to output text ------------------------------------------------------------------------------")
 output_dir = '/VLM/output/'
-output_file = output_dir + 'output.txt'
+output_file = output_dir + 'output_image.txt'
 with open(output_file, 'w') as f:
     for output_generated in output:
         f.write(output_generated)

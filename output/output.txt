@@ -1,98 +1,166 @@
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the keyboard from a different angle.
-3. The camera then moves to show the keyboard from a different angle.</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then pans to the right, revealing a white table.
-3. The camera then pans to the left, revealing</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then pans to the right, revealing a white table.
-3. The camera then pans to the left, revealing</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a black keyboard with white letters on the keys.
-2. The camera then pans to the right, showing a white table with a black computer mouse pad.
-3.</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the keyboard from a different angle.
-3. The camera then moves to show the keyboard from a different angle.</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then pans to the right, revealing a white table.
-3. The camera then pans to the left, revealing</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then pans to the right, revealing a white table.
-3. The camera then pans to the left, revealing</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a black keyboard with white letters on the keys.
-2. The camera then pans to the right, showing a white table with a black computer mouse pad.
-3.</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the keyboard from a different angle.
-3. The camera then moves to show the keyboard from a different angle.</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then pans to the right, revealing a white table.
-3. The camera then pans to the left, revealing</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then pans to the right, revealing a white table.
-3. The camera then pans to the left, revealing</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a black keyboard with white letters on the keys.
-2. The camera then pans to the right, showing a white table with a black computer mouse pad.
-3.</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the keyboard from a different angle.
-3. The camera then moves to show the keyboard from a different angle.</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then pans to the right, revealing a white table.
-3. The camera then pans to the left, revealing</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then pans to the right, revealing a white table.
-3. The camera then pans to the left, revealing</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a black keyboard with white letters on the keys.
-2. The camera then pans to the right, showing a white table with a black computer mouse pad.
-3.</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the keyboard from a different angle.
-3. The camera then moves to show the keyboard from a different angle.</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then pans to the right, revealing a white table.
-3. The camera then pans to the left, revealing</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then pans to the right, revealing a white table.
-3. The camera then pans to the left, revealing</s>1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
-1. The video starts with a close-up of a computer keyboard.
-2. The camera then moves to show the entire keyboard.
-3. The camera then moves to show the entire keyboard.
+Inference time (s): 0.00012731552124023438 
+1. A person is plugging a black USB cable into a black device.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a black device.
+2. The person is wearing a red shirt.
+3. The person is holding a pink phone.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a black device.
+2. The person is wearing a red shirt.
+3. The person is holding a pink phone.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a grey and black electronic device.
+2. The person is wearing a red shirt.
+3. The electronic device has a black cord and a grey and black body.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a grey and black electronic device.
+2. The person is wearing a red shirt.
+3. The electronic device has a slot on the side.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a grey and black electronic device.
+2. The person is wearing a red shirt.
+3. The electronic device has a slot on the side.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a grey and black electronic device.
+2. The person is wearing a red shirt.
+3. The electronic device has a slot on the side.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a grey and black electronic device.
+2. The person is wearing a red and black shirt.
+3. The electronic device has a black USB port.
+
+Inference time (s): 0.00012731552124023438 
+1. A person is plugging a black cord into a black and gray device.
+2. The person is wearing a pink shirt.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a laptop.
+2. The person is wearing a pink shirt.
+3. The laptop is black.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a laptop.
+2. The person is wearing a pink shirt.
+3. The laptop is black.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a grey and black electronic device.
+2. The person is wearing a pink shirt.
+3. The electronic device has a black USB port.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a close-up of a black computer with a USB port. A black USB cable is plugged into the USB port.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a close-up of a black electronic device with a USB port.
+2. A black USB cable is plugged into the USB port.
+3. The video does not show any movement or action.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a grey and black electronic device.
+2. The person is wearing a pink shirt.
+3. The electronic device has a black USB port.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person plugging a black USB cable into a grey and black electronic device.
+2. The person is wearing a white shirt.
+3. The electronic device has a black USB port.
+
+Inference time (s): 0.00012731552124023438 
+1 person is sitting at a table with a white cloth on it. They are holding a camera and taking pictures.
+
+Inference time (s): 0.00012731552124023438 
+1. A man is sitting at a table. 2. He is wearing a white shirt. 3. He is holding a cell phone in his hand.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a man sitting at a table with his hands moving quickly.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a man sitting at a table with his hands moving rapidly.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a man sitting at a table with his hands moving rapidly.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a person sitting at a table with a phone in front of them. The person is wearing a white shirt and is seen talking on the phone.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a person sitting at a table with a phone in front of them. The person is wearing a white shirt and is seen talking on the phone.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a person sitting at a table with a black object in front of them. The person is wearing a white shirt and has a black object on the table. They are seen talking and moving their hands.
+
+Inference time (s): 0.00012731552124023438 
+1. A person is sitting at a table.
+2. The person is wearing a white shirt.
+3. The person is holding a phone.
+
+Inference time (s): 0.00012731552124023438 
+1. A man is sitting at a table.
+2. He is wearing a white shirt.
+3. He is holding a black cell phone.
+4. He is talking on the phone.
+5. He is looking at the camera.
+
+Inference time (s): 0.00012731552124023438 
+1. A man is seen talking on the phone.
+2. A man is seen talking on the phone.
+3. A man is seen talking on the phone.
+4. A man is seen talking on the phone.
+5. A man is seen talking on the phone.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a man and a woman sitting at a table. 2. The man is wearing a white shirt. 3. The woman is wearing a red shirt.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a man and a woman sitting at a table. 2. The man is wearing a white shirt. 3. The woman is wearing a red shirt.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person sitting at a table with a laptop.
+2. The person is wearing a white shirt.
+3. The person is using a black keyboard.
+4. The person is wearing a black watch.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person sitting at a table with a laptop.
+2. The person is wearing a white shirt.
+3. The person is using a black keyboard.
+4. The person is wearing a red shirt.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a person sitting at a table with a laptop.
+2. The person is wearing a white shirt.
+3. The person is using a mouse.
+4. The person is talking on the phone.
+
+Inference time (s): 0.00012731552124023438 
+2 people are working on their laptops.
+
+Inference time (s): 0.00012731552124023438 
+2 people are sitting at a table. The person on the left is using a laptop. The person on the right is using a mouse.
+
+Inference time (s): 0.00012731552124023438 
+1. The video shows a group of people sitting at a table. 2. The people are using computers. 3. The people are talking.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a man and a woman sitting at a table. The man is wearing a white shirt and is using a computer mouse. The woman is wearing a red shirt and is using a laptop.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a man and a woman sitting at a table. The man is wearing a white shirt and has a black watch on his left wrist. The woman is wearing a red sweater and has a black watch on her left wrist. They are both using their laptops.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a man and a woman sitting at a table. The man is wearing a white shirt and has a black watch on his left wrist. The woman is wearing a red shirt. They are both using their laptops.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a man and a woman sitting at a table. The man is wearing a white shirt and has a black watch on his left wrist. The woman is wearing a red shirt. They are both using laptops. The man is using a black and silver laptop, while the woman is using a white laptop.
+
+Inference time (s): 0.00012731552124023438 
+The video shows a man and a woman sitting at a table. The man is wearing a white shirt and the woman is wearing a red shirt. They are both using their laptops. The man is using a black and silver laptop while the woman is using a white laptop.
+

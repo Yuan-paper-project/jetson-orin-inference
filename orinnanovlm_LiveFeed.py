@@ -1,20 +1,3 @@
-#!/usr/bin/env python3
-#
-# Example for vision/language model inference on continuous video streams
-# by keeping a rolling history of the past N frames (--max-images=N)
-#
-# You can run it on video files or devices like this:
-#
-#    python3 -m nano_llm.vision.video \
-#      --model Efficient-Large-Model/VILA1.5-3b \
-#      --max-images 8 \
-#      --max-new-tokens 48 \
-#      --video-input /data/my_video.mp4 \
-#      --video-output /data/my_output.mp4 \
-#      --prompt 'What changes occurred in the video?'
-#
-# The model should have been trained to understand video sequences (like VILA-1.5)
-#
 import time
 import logging
 import os
@@ -30,12 +13,13 @@ prompts = ['Describe what is happening in the video. Dont list your answers']
 
 
 model = NanoLLM.from_pretrained(
-    model = "Efficient-Large-Model/VILA1.5-3b" 
+    model = "Efficient-Large-Model/VILA-2.7b" # or use "Efficient-Large-Model/VILA1.5-3b"
 )
 
 assert(model.has_vision)
 chat_history = ChatHistory(model, system_prompt = "Do not answer by listing")
 chat_history.append(role='user', text='What is 2+2?')
+logging.info(f"Warmup response:  '{model.generate(chat_history.embed_chat()[0], streaming=False)}'".replace('\n','\\n'))
 chat_history.reset()
 
 
@@ -56,17 +40,19 @@ def on_video(image):
 
 
 video_source = VideoSource("/dev/video0")
-# video_source.add(on_video, threaded=False)
-
+video_source.add(on_video, threaded=False)
+video_source.start()
 
 output = []
-startime = time.time()
+starttime = time.time()
 while True:
-    image = video_source.capture()
-    last_image = cudaMemcpy(image)
-    numpyimage = cudaToNumpy(last_image)
+    #image = video_source.capture()
+    #last_image = cudaMemcpy(image)
+    # numpyimage = cudaToNumpy(last_image)
+    if last_image == None:
+        continue
     chat_history.append('user', text=f'Image {num_images + 1}:')
-    chat_history.append('user', image=numpyimage)
+    chat_history.append('user', image=last_image)
     
     last_image = None
     num_images += 1
@@ -77,17 +63,18 @@ while True:
         
         print('>>', prompt)
         
-        startime = time.time()
+        start_time = time.time()
         reply = model.generate(
             embedding,
             kv_cache=chat_history.kv_cache,
             max_new_tokens=1024,
-            repetition_penalty=10.0,
+            # repetition_penalty=10.0,
             temperature=0.7,
-            # top_p=args.top_p,
+            top_p=0.95,
         )
-
-        print(f"Time for inference: {time.time() - startime}")
+        end_time = time.time()
+        inference_time = end_time - start_time
+        #print(f"Time for inference: {time.time() - startime}")
         output_text = ''
         for token in reply:
             if token != '</s>':
@@ -107,13 +94,14 @@ while True:
         chat_history.reset()
         num_images = 0
         
-    if video_source.eos:
+    if video_source.eos or (time.time() - starttime) > 30:
         video_source.stream.Close()
         break
 
 print("Writing results to output text ------------------------------------------------------------------------------")
 output_dir = '/VLM/output/'
-output_file = output_dir + 'output.txt'
+output_file = output_dir + 'output_livefeed.txt'
 with open(output_file, 'w') as f:
     for output_generated in output:
-        f.write(output_generated)
+        f.write(f"Inference time (s): {inference_time} \n")
+        f.write(output_generated + "\n")

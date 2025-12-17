@@ -1,90 +1,4040 @@
-1. The video shows a busy highway with multiple lanes of traffic.
-2. The video captures a scene of a car accident on the highway.
-1. The video shows a busy highway with multiple lanes of traffic.
-2. The video captures a scene of a car accident on the highway.
-1. The video shows a busy highway with multiple lanes of traffic.
-2. The video captures a scene of a car accident on the highway.
-1. The video shows a busy highway with multiple lanes of traffic.
-2. The video captures a scene of a car accident on the highway.
-1. The video shows a busy highway with multiple lanes of traffic.
-2. The video captures a scene of a car accident on the highway.
-1. The video shows a busy highway with multiple lanes of traffic.
-2. The video captures a scene of a car accident on the highway.
-1. The video shows a busy highway with multiple lanes of traffic.
-2. The video captures a scene of a car accident on the highway.
-1. The video shows a busy highway with multiple lanes of traffic.
-2. The video captures a scene of a car accident on the highway.
+Output for video myvideo.mp4 
+1. The video shows a busy highway with many cars driving on it.
+2. The video shows a car driving on the highway.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars driving in both directions. The cars are moving slowly, and there is a large group of cars in the same lane.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars traveling in both directions. The cars are mostly white, with a few black and gray ones. There is a white van driving on the right side of the road. The sky is overcast, and the trees on the side of the road are bare.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and there is a visible road sign.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are of various colors, including white, black, and silver. 3. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on it.
+2. The video shows a car driving on the highway.
+3. The video shows a car driving on the highway.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars driving in both directions. The cars are of various colors, including white, black, and silver. The cars are moving slowly, indicating heavy traffic. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and gray. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The cars are of various colors, including white, black, and shades of gray. 4. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and a white van driving down the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The colors of the cars vary, with some having darker shades and others being lighter.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few larger vehicles like trucks. 3. The colors of the cars vary, with some having darker shades and others being lighter.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway.
+2. The cars are moving slowly.
+3. The cars are in different lanes.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The cars are of various colors, including black, white, and gray.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The cars are of various colors, including black, white, and gray.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The cars are mostly in shades of white, black, and gray. 4. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The cars are of different colors, including white, black, and silver.
+3. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles on the highway include cars, trucks, and a white van. 3. The cars are of various colors, including white, black, and silver.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars driving in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and there is a white van driving in the same direction as the cars.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles on the highway include cars, trucks, and a white van. 3. The cars are of various colors, including black, white, and silver. 4. The trucks are white and appear to be carrying cargo.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles include cars, trucks, and a white van with red and blue text on it. 3. The cars are of various colors, including black, white, and silver.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles on the highway include cars, trucks, and a white van with the words "DRAINAGE DIVISION" written on the side.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles on the highway include cars, trucks, and a white van with red and black text on the side that reads "DRAINAGE DIVISION." 3. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles on the highway include cars, trucks, and a white van with red and black text on the side that reads "DRAINAGE DIVISION." 3. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The colors of the cars vary, with some having a darker shade, while others are lighter.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with many cars driving on it.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. The cars are moving slowly, indicating heavy traffic. The sky is overcast, and the trees on either side of the highway are bare, suggesting it is either autumn or winter.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the trees on the side of the road are green.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the trees on the side of the road are green.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars driving on it.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars driving on it.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. The cars are moving slowly, indicating heavy traffic. The sky is overcast, and the trees on the side of the highway are bare, suggesting it is either autumn or winter.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the road is dry.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. The cars are moving slowly, indicating heavy traffic. The sky is overcast, and the trees on the side of the highway are bare, suggesting it is either autumn or winter.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the trees on the side of the road are green.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear, and the trees on the side of the road are green.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with many cars and trucks driving on it.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road. 2. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the trees on the side of the road are green.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The cars are of various colors, including white, black, and red.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The cars are of various colors, including white, black, and red.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars driving on it.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The cars are moving slowly, indicating heavy traffic.
+3. The cars are of various colors, including white, black, and silver.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars driving in both directions. The cars are of various colors, including white, black, and silver. The cars are moving slowly, indicating heavy traffic. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars driving in both directions. The cars are of various colors, including white, black, and silver. The cars are moving slowly, indicating heavy traffic. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012922286987304688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012922286987304688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog running through a grassy field.
+2. The dog is a Corgi.
+3. The dog is running towards the camera.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a corgi running towards the camera.
+2. The corgi is a small breed of dog with a short, smooth, reddish-brown coat.
+3. The dog has a pink nose and is wearing a red collar.
+4. The dog is running on a lush green lawn.
+5. The background shows a row of tall, white residential buildings.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog running through a grassy field.
+2. The dog is seen running towards the camera.
+3. The dog is seen running away from the camera.
+4. The dog is seen running towards the camera again.
+5. The dog is seen running away from the camera.
+6. The dog is seen running towards the camera.
+7. The dog is seen running away from the camera.
+8. The dog is seen running towards the camera.
+9. The dog is seen running away from the camera.
+10. The dog is seen running</s>
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog running through a grassy field.
+2. The dog is seen running towards the camera.
+3. The dog is seen running away from the camera.
+4. The dog is seen running towards the camera again.
+5. The dog is seen running away from the camera.
+6. The dog is seen running towards the camera.
+7. The dog is seen running away from the camera.
+8. The dog is seen running towards the camera.
+9. The dog is seen running away from the camera.
+10. The dog is seen running</s>
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog running through a grassy field.
+2. The dog is seen running towards the camera.
+3. The dog is seen running away from the camera.
+4. The dog is seen running towards the camera again.
+5. The dog is seen running away from the camera.
+6. The dog is seen running towards the camera.
+7. The dog is seen running away from the camera.
+8. The dog is seen running towards the camera.
+9. The dog is seen running away from the camera.
+10. The dog is seen running</s>
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass. The dog is brown and white.
+2. The camera then pans to the right, showing the Corgi's back as it gets up.
+3. The Corgi then starts running towards the camera.
+4. The dog runs towards the camera, its mouth open and tongue out.
+5. The Corgi then stops and looks at the camera with a happy expression.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi standing on a lush green lawn. The dog appears to be a young adult with a reddish-brown and white coat.
+2. The Corgi then begins to run across the lawn, with its tail wagging.
+3. As the video progresses, the Corgi continues to run across the lawn, with its tongue hanging out.
+4. The video ends with the Corgi running out of the frame.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi running towards the camera.
+2. The Corgi is a small, sturdy-looking breed with a short, smooth, reddish-brown coat.
+3. The dog has a happy and playful expression on its face.
+4. The Corgi is running on a lush green lawn.
+5. The background shows a row of tall, white residential buildings.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a corgi standing in a grassy field.
+2. The corgi is looking directly at the camera.
+3. The corgi is panting.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a cute brown and white dog standing in a green field.
+2. The dog is looking at the camera with its tongue out.
+3. The dog is standing in the grass with its ears perked up.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a cute brown and white dog running through a lush green field.
+2. The dog is a Corgi and is wearing a green collar.
+3. The dog is running towards the camera with its tongue out.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass. 2. The camera then pans out to show the entire Corgi lying on the grass. 3. The Corgi then starts to stand up.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass. 2. The camera then pans out to reveal the entire scene. 3. The Corgi then stands up and starts walking towards the camera.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi standing in a grassy field. The dog appears to be a young adult with a reddish-brown coat.
+2. The camera then pans to the right, revealing a blurred background of a building.
+3. The Corgi then begins to move its head back and forth, possibly indicating that it is feeling a bit dizzy or that it is trying to shake off some dirt.
+4. The dog then starts to shake its body, causing the grass to fly up around it.
+</s>
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi standing in a grassy field. The dog appears to be a young adult with a predominantly red and white coat.
+2. The Corgi then begins to run across the field.
+3. As the video progresses, the Corgi continues to run, with its tail wagging.
+4. The dog's ears are perked up, indicating alertness or excitement.
+5. The Corgi's eyes are focused ahead, suggesting that it is moving towards something or someone.
+6. The dog</s>
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass. The dog is looking directly at the camera with its tongue out.
+2. The camera then pans out to show the entire Corgi lying on the grass.
+3. The Corgi then stands up and starts walking towards the camera.
+4. The Corgi then stops and looks at the camera.
+5. The Corgi then starts walking away from the camera.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog with a black nose.
+2. The dog is standing in a green grassy field.
+3. The dog is looking down at the ground.
+
+Inference time (s): 0.00012946128845214844 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. A corgi is seen walking through a field.
+2. The corgi is seen walking through the grass.
+3. The corgi is seen walking through the grass.
+4. The corgi is seen walking through the grass.
+5. The corgi is seen walking through the grass.
+6. The corgi is seen walking through the grass.
+7. The corgi is seen walking through the grass.
+8. The corgi is seen walking through the grass.
+9. The corgi is seen walking through the grass.
+1</s>
+Inference time (s): 0.00012946128845214844 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars and buses driving by.
+2. The video shows a man walking on the sidewalk.
+3. The video shows a man walking on the sidewalk.
+
+Inference time (s): 0.00012874603271484375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars, buses, and people walking.
+2. The video shows a man walking on the sidewalk.
+3. The video shows a man walking on the sidewalk.
+
+Inference time (s): 0.00012874603271484375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars and buses driving by.
+2. The video shows a man walking on the sidewalk.
+3. The video shows a man walking on the sidewalk.
+
+Inference time (s): 0.00012874603271484375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars, buses, and people walking.
+2. The colors of the vehicles are mostly white, black, and yellow.
+3. The buildings are tall and have many windows.
+
+Inference time (s): 0.00012874603271484375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars, buses, and people walking.
+2. The video shows a man wearing a white shirt and black pants walking on the sidewalk.
+3. The video shows a man wearing a white shirt and black pants walking on the sidewalk.
+
+Inference time (s): 0.00012874603271484375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+The video shows a busy street with cars and buses driving by. There are also pedestrians walking on the sidewalk. The buildings are tall and have many windows.
+
+Inference time (s): 0.00012874603271484375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+The video shows a busy street with cars and buses driving by. There are also pedestrians walking on the sidewalk. The buildings are tall and have many windows.
+
+Inference time (s): 0.00012874603271484375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+The video shows a busy street with cars, buses, and people walking. The colors are mostly muted, with the exception of the bright blue buses. The shapes of the vehicles are mostly rectangular, with the occasional roundness of the buses. The attributes of the objects are mostly metallic, with the occasional colorful design on the buses.
+
+Inference time (s): 0.00012874603271484375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+The video shows a busy street with many cars and buses driving down it.
+
+Inference time (s): 0.00012874603271484375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with several buses and cars driving by.
+2. The video shows a busy street with several buses and cars driving by.
+
+Inference time (s): 0.00012874603271484375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with several buses and cars driving by.
+2. The video shows a man walking on the sidewalk.
+3. The video shows a man walking on the sidewalk.
+
+Inference time (s): 0.00012874603271484375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with several buses and cars driving by.
+2. The video shows a man walking on the sidewalk.
+3. The video shows a man walking on the sidewalk.
+
+Inference time (s): 0.00012874603271484375 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with many cars driving on it.
+2. The video shows a car driving on the highway.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars driving in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and there is a clear sky above.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is overcast, and the road is wet, suggesting recent rain. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is overcast, and the road is wet, suggesting recent rain. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is overcast, and the road is surrounded by trees.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is overcast, and the road is wet, suggesting recent rain.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is overcast, and the road is wet, suggesting recent rain. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The cars are of various colors, including white, black, and shades of blue and gray.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road. The cars are in different lanes and there is a white van with blue lights on the right side of the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The colors of the cars vary, with some having a darker shade, while others are lighter.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few larger trucks visible. 3. The colors of the cars vary, with some having a darker shade, while others are lighter.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly. 3. There is a police car with blue lights on the right side of the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly. 3. There is a police car with blue lights on the right side of the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly. 3. There is a police car with blue lights on the right side of the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly. 3. There is a police car with blue lights on the right side of the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The cars are mostly in shades of white, black, and gray. 4. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The cars are of various colors, including white, black, and silver.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles on the highway include cars, trucks, and a white van. 3. The cars are of various colors, including white, black, and silver. 4. The trucks are white and black.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars driving in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars driving in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The colors of the cars vary, with some having a darker shade, while others are lighter.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a long line of cars and trucks driving on the road.
+3. The video shows a long line of cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles on the highway include cars, trucks, and a white van. 3. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles on the highway include cars, trucks, and a white van with red and blue lettering. 3. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are several cars and trucks driving on the road. The vehicles are moving slowly, indicating heavy traffic. The sky is overcast, and the surrounding area appears to be a forested area.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The colors of the cars vary, with some having a darker shade than others.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The colors of the cars vary, with some having a darker shade, while others are lighter.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with many cars and trucks driving on it.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the trees on the side of the road are green.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the trees on the side of the road are green.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the trees on the side of the road are green.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars driving on it.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars driving on it.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is blue and there are trees on the side of the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the road is dry.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The cars are of various colors, including white, black, and gray.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars driving on it.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. The cars are moving slowly, indicating heavy traffic. The sky is overcast, and the trees on the side of the highway are bare, suggesting it is either autumn or winter.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. The cars are moving slowly, indicating heavy traffic. The sky is overcast, and the trees on the side of the highway are bare, suggesting it is either autumn or winter.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The colors of the cars vary, with some having a white, black, or grey color. 4. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars driving on it.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the trees on the side of the road are green.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the trees on the side of the road are green.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The cars are of various colors, including white, black, and red.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars driving on it.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars driving in both directions. The cars are moving slowly, indicating heavy traffic. The sky is overcast, and the trees on either side of the highway are bare, suggesting it is either autumn or winter.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars driving in both directions. The cars are of various colors, including white, black, and silver. The cars are moving slowly, indicating heavy traffic. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars driving in both directions. The cars are of various colors, including white, black, and silver. The cars are moving slowly, indicating heavy traffic. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00020551681518554688 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars driving on it.
+
+Inference time (s): 0.00020551681518554688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog running through a grassy field.
+2. The dog is a Corgi.
+3. The dog is running towards the camera.
+
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a corgi running towards the camera.
+2. The corgi is a small breed of dog with a short, smooth, reddish-brown coat.
+3. The dog has a black nose and appears to be in good health.
+4. The dog is wearing a red collar.
+
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a cute brown and white dog running through a lush green field.
+2. The dog is seen running towards the camera with its tongue out.
+3. The dog is seen running towards the camera with its tongue out.
+
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a cute brown and white dog running in a grassy field.
+2. The dog is seen running towards the camera.
+3. The dog is seen running away from the camera.
+4. The dog is seen running towards the camera again.
+5. The dog is seen running away from the camera.
+6. The dog is seen running towards the camera.
+7. The dog is seen running away from the camera.
+8. The dog is seen running towards the camera.
+9. The dog is seen running away from the camera.
+10. The dog is</s>
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a cute brown and white dog with a red collar running through a lush green field.
+2. The dog is seen running towards the camera with its tongue out.
+3. The dog is seen running away from the camera with its tongue out.
+
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a corgi running towards the camera.
+2. The corgi is a medium-sized breed with a short, smooth, reddish-brown coat.
+3. The dog has a sturdy build, with a broad head and a curled tail.
+4. The corgi has a happy and playful demeanor, with a wagging tail and a wagging tail.
+5. The dog is wearing a red collar with a metal buckle.
+
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a corgi running towards the camera.
+2. The corgi is a medium-sized breed with a short, smooth, reddish-brown coat.
+3. The dog has a sturdy build, with a broad head, short legs, and a curled tail.
+4. The corgi has a black mask around its eyes and a black stripe on its back.
+5. The dog has a happy and playful demeanor, with a wagging tail and a wagging tail.
+6. The dog is we</s>
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass.
+2. The Corgi is a small, sturdy-looking breed with a short, smooth, reddish-brown coat.
+3. The dog has a happy and playful expression on its face.
+4. The Corgi is wearing a red collar with a metal buckle.
+5. The dog's tongue is hanging out of its mouth.
+6. The Corgi is looking directly at the camera with a bright and attentive eye.</s>
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog running through a green field.
+2. The dog is seen running towards the camera.
+3. The dog is seen running towards the camera.
+
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. A corgi is running towards the camera.
+2. The corgi is running towards the camera.
+3. The corgi is running towards the camera.
+4. The corgi is running towards the camera.
+5. The corgi is running towards the camera.
+6. The corgi is running towards the camera.
+7. The corgi is running towards the camera.
+8. The corgi is running towards the camera.
+9. The corgi is running towards the camera.
+10. The corgi is running towards</s>
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog running through a lush green field.
+2. The dog is seen running towards the camera.
+3. The dog is seen running away from the camera.
+4. The dog is seen running towards the camera again.
+5. The dog is seen running away from the camera.
+6. The dog is seen running towards the camera.
+7. The dog is seen running away from the camera.
+8. The dog is seen running towards the camera.
+9. The dog is seen running away from the camera.
+10. The dog is seen</s>
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on a lush green lawn. The dog appears to be relaxed and at ease.
+2. The camera then pans out to reveal the entire scene. The Corgi is surrounded by a large, open space that appears to be a backyard or a park.
+3. The dog then starts to move around, playfully jumping up and down.
+4. The Corgi continues to move around, playfully jumping up and down.
+
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass. 2. The camera then pans out to show the entire Corgi lying on the grass. 3. The Corgi then stands up and starts walking towards the camera.
+
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass.
+2. The camera then pans out to reveal the entire scene.
+3. The Corgi then stands up and starts walking towards the camera.
+4. The Corgi then stops and looks at the camera.
+5. The Corgi then starts to shake its body.
+6. The Corgi then starts to bark.
+
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass. The dog is looking directly at the camera with a relaxed and happy expression.
+2. The camera then pans out to reveal the entire scene. The Corgi is lying on a lush green lawn with a blurred background of a building.
+3. The dog then starts to move its head back and forth, shaking its body and making a squeaking sound.
+4. The video then cuts to a close-up of the dog's face. The Corgi has</s>
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass. The dog is brown and white with a black nose. It is looking directly at the camera with its mouth open.
+2. The camera then pans to the right, revealing the dog's pink tongue hanging out of its mouth.
+3. The video then cuts to a close-up of the dog's face, showing its brown eyes and black nose.
+4. The camera then pans to the left, showing the dog's pink tongue hanging out of its mouth.
+</s>
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog standing in a green field.
+2. The dog is looking directly at the camera.
+3. The dog is standing in the grass.
+
+Inference time (s): 0.00012159347534179688 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. A corgi is seen running through a field.
+2. The corgi is seen running through the grass.
+3. The corgi is seen running through the grass.
+4. The corgi is seen running through the grass.
+5. The corgi is seen running through the grass.
+6. The corgi is seen running through the grass.
+7. The corgi is seen running through the grass.
+8. The corgi is seen running through the grass.
+9. The corgi is seen running through the grass.
+1</s>
+Inference time (s): 0.00012159347534179688 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars and buses driving by.
+2. The video shows a man walking on the sidewalk.
+3. The video shows a man walking on the sidewalk.
+
+Inference time (s): 0.00011396408081054688 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars, buses, and people walking.
+2. The video shows a man walking on the sidewalk.
+3. The video shows a man walking on the sidewalk.
+
+Inference time (s): 0.00011396408081054688 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars, buses, and motorcycles driving by.
+2. The video shows a man walking on the sidewalk.
+3. The video shows a man walking on the sidewalk.
+
+Inference time (s): 0.00011396408081054688 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars, buses, and motorbikes driving by.
+2. The video shows a man wearing a white shirt and black pants walking on the sidewalk.
+3. The video shows a man wearing a white shirt and black pants walking on the sidewalk.
+
+Inference time (s): 0.00011396408081054688 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars, buses, and motorbikes driving by.
+2. The video shows a man wearing a white shirt and black pants walking on the sidewalk.
+3. The video shows a man wearing a white shirt and black pants walking on the sidewalk.
+
+Inference time (s): 0.00011396408081054688 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars, buses, and motorcycles driving by.
+2. The video shows a man wearing a white shirt and black pants walking on the sidewalk.
+3. The video shows a man wearing a white shirt and black pants walking on the sidewalk.
+
+Inference time (s): 0.00011396408081054688 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video starts with a view of a busy street with cars, buses, and people walking.
+2. The camera then pans to the right, showing a man walking on the sidewalk.
+3. The camera then pans to the left, showing a man walking on the sidewalk.
+4. The camera then pans to the right, showing a man walking on the sidewalk.
+5. The camera then pans to the left, showing a man walking on the sidewalk.
+6. The camera then pans to the right, showing a man walking on the sidewalk.</s>
+Inference time (s): 0.00011396408081054688 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars, buses, and people walking.
+2. The colors of the vehicles are mostly yellow, white, and blue.
+3. The buildings are tall and have many windows.
+
+Inference time (s): 0.00011396408081054688 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+The video shows a busy street with many people walking on the sidewalk. There are cars driving on the street and buildings lining the street.
+
+Inference time (s): 0.00011396408081054688 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with many cars driving on it.
+2. The video shows a car driving on the highway.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars driving in both directions. The cars are of various colors, including white, black, and silver. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and there is a visible road sign.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and there is a visible road sign.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is overcast, and the road is surrounded by trees.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+911 is a television show that follows the lives of emergency responders.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is overcast, and the trees on the side of the road are bare.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is overcast, and the road is wet, suggesting recent rain. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is overcast, and the road is wet, suggesting recent rain. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The cars are of various colors, including white, black, and shades of blue and gray.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with many cars driving on it.
+2. The video shows a car driving on the highway.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and blue. The vehicles are moving slowly, indicating heavy traffic. The highway is surrounded by trees, and the sky is overcast.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The cars are of various colors, including white, black, and shades of gray. 4. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few larger trucks visible. 3. The cars are of various colors, including white, black, and shades of gray. 4. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway.
+2. The cars are driving slowly.
+3. The cars are all the same color.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway.
+2. The cars are moving slowly.
+3. The cars are in different lanes.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly. 3. The cars are mostly silver.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a long line of cars on a highway. 2. The cars are moving slowly. 3. The cars are mostly silver.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The cars are of various colors, including black, white, and gray.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The vehicles are of various makes and models, including sedans, SUVs, and trucks.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with many cars driving on it.
+2. The video shows a group of cars driving on the highway.
+3. The video shows a group of cars driving on the highway.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The cars are of different colors, including white, black, and blue.
+3. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The cars are of various colors, including white, black, and gray.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple cars traveling in both directions. 2. The cars are of various colors, including white, black, and gray. 3. The cars are of different sizes and models.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles on the highway include cars, trucks, and a white van. 3. The cars are of various colors, including white, black, and silver. 4. The trucks are white and appear to be carrying cargo.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles include cars, trucks, and a van. 3. The colors of the cars vary, with some being white, black, and others being shades of blue, gray, and red.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars and trucks driving on the road.
+2. The video shows a long line of cars driving on the road.
+3. The video shows a long line of cars driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles on the highway include cars, trucks, and a white van with red and blue lettering. 3. The vehicles are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are several cars and trucks driving on the road. The vehicles are moving slowly, indicating heavy traffic. The sky is overcast, and the trees lining the highway are bare, suggesting it is either autumn or winter.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles include cars, trucks, and a white van with red and black text on the side that reads "DRAINAGE DIVISION." 3. The cars are of various colors, including white, black, and silver. 4. The trucks are white and appear to be carrying construction or utility equipment.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with many cars driving on it.
+2. The video shows a person walking on the sidewalk.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars traveling in both directions. The cars are mostly white, with a few darker colored cars. The highway is surrounded by trees.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving in both directions. The cars are mostly white, with a few darker colored cars. The highway is surrounded by trees.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving in both directions. The cars are mostly white, with a few darker colored cars. The highway is surrounded by trees.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the trees on the side of the road are green.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. The cars are moving slowly, indicating heavy traffic. The sky is overcast, and the trees on either side of the highway are bare, suggesting it is either autumn or winter.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars driving on it.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The colors of the cars vary, with some being white, black, and others being red, blue, and gray.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with many cars driving on it.
+2. The video shows a car driving on the highway.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars traveling in both directions. The cars are mostly white, with a few black and gray ones. The highway is surrounded by trees and there are no visible landmarks.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with many cars traveling in both directions. The cars are mostly white, with a few colored cars visible. The highway is surrounded by trees and has a white line in the middle.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. There are cars and trucks driving on the road. The sky is clear and the trees on the side of the road are green.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The vehicles are mostly cars, with a few trucks visible. 3. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with many cars driving on it.
+2. The video shows a large group of cars driving on the highway.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with cars and trucks driving on it.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple lanes of traffic. The cars are moving slowly, indicating heavy traffic. The sky is overcast, and the trees on the side of the highway are bare, suggesting it is either autumn or winter.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The cars are of various colors, including white, black, and red.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic. 3. The cars are of various colors, including white, black, and red.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on it.
+2. The video shows a car driving on the highway.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The video shows a busy highway with cars driving on the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with cars driving on the road.
+2. The cars are moving slowly, indicating heavy traffic.
+3. The cars are of various colors, including white, black, and silver.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1. The video shows a busy highway with multiple lanes of traffic. 2. The cars are moving slowly, indicating heavy traffic.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video shows a busy highway with multiple cars traveling in both directions. The cars are of various colors, including white, black, and silver. The highway is surrounded by trees and has multiple lanes.
+
+Inference time (s): 0.00012040138244628906 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog running through a grassy field.
+2. The dog is a Corgi.
+3. The dog is running towards the camera.
+
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a corgi running towards the camera.
+2. The corgi is a small breed of dog with a short, smooth, reddish-brown coat.
+3. The dog has a pink nose and is wearing a red collar.
+4. The dog is running on a lush green lawn.
+5. The background shows a row of tall, white residential buildings.
+
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog running through a grassy field.
+2. The dog is seen running towards the camera.
+3. The dog is seen running away from the camera.
+4. The dog is seen running towards the camera again.
+5. The dog is seen running away from the camera.
+6. The dog is seen running towards the camera.
+7. The dog is seen running away from the camera.
+8. The dog is seen running towards the camera.
+9. The dog is seen running away from the camera.
+10. The dog is seen running</s>
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog running through a grassy field.
+2. The dog is seen running towards the camera.
+3. The dog is seen running away from the camera.
+4. The dog is seen running towards the camera again.
+5. The dog is seen running away from the camera.
+6. The dog is seen running towards the camera.
+7. The dog is seen running away from the camera.
+8. The dog is seen running towards the camera.
+9. The dog is seen running away from the camera.
+10. The dog is seen running</s>
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a corgi running through a grassy field.
+2. The corgi is seen running towards the camera.
+3. The corgi is seen running away from the camera.
+4. The corgi is seen running towards the camera again.
+5. The corgi is seen running away from the camera.
+6. The corgi is seen running towards the camera.
+7. The corgi is seen running away from the camera.
+8. The corgi is seen running towards the camera.
+9. The corgi is seen</s>
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass.
+2. The Corgi then stands up and starts walking towards the camera.
+3. The Corgi then starts running towards the camera.
+4. The Corgi then stops and looks at the camera.
+5. The Corgi then starts running towards the camera again.
+6. The Corgi then stops and looks at the camera.
+7. The Corgi then starts running towards the camera again.
+8. The Corgi then stops and looks at the camera.
+</s>
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a corgi running towards the camera.
+2. The corgi is a medium-sized breed with a short, smooth, reddish-brown coat.
+3. The dog has a black mask on its face, which is typical for the breed.
+4. The dog has a bushy tail that is held high.
+5. The dog has a pink tongue and appears to be panting.
+6. The background is blurred, but it appears to be an outdoor setting with green grass.
+
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi standing in a grassy field. The dog appears to be a young adult with a predominantly red and white coat.
+2. The Corgi then begins to run across the field, with its tail wagging.
+3. As the video progresses, the Corgi continues to run, with its ears perked up and a playful expression on its face.
+4. The dog's movements are swift and energetic, suggesting that it is in good health and well-trained.
+5. The background</s>
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog standing in a green field.
+2. The dog is looking at the camera.
+3. The dog is standing in the grass.
+
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a cute brown and white dog standing in a green field.
+2. The dog is looking at the camera with a happy expression.
+3. The dog is licking its nose.
+4. The dog is looking down at something in the grass.
+5. The dog is standing in the grass.
+
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a brown and white dog with a red nose and a green collar.
+2. The dog is seen standing on a green lawn with a blurred background.
+3. The dog is seen standing on a green lawn with a blurred background.
+
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass.
+2. The camera then pans out to reveal the entire scene.
+3. The Corgi then stands up and starts walking towards the camera.
+4. The Corgi then stops and looks at the camera.
+5. The Corgi then starts licking its paw.
+6. The Corgi then starts licking its nose.
+7. The Corgi then starts licking its mouth.
+8. The Corgi then starts licking its</s>
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video shows a corgi dog lying on the grass.
+2. The dog is seen lying on the grass.
+3. The dog is seen lying on the grass.
+4. The dog is seen lying on the grass.
+5. The dog is seen lying on the grass.
+6. The dog is seen lying on the grass.
+7. The dog is seen lying on the grass.
+8. The dog is seen lying on the grass.
+9. The dog is seen lying on the grass.
+10. The dog is seen lying on the grass.
+
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass. The dog is looking directly at the camera.
+2. The camera then pans out to show the entire field of grass.
+3. The Corgi then stands up and starts walking towards the camera.
+4. The dog then stops and looks at the camera.
+5. The Corgi then starts licking its paw and wipes its face.
+6. The dog then starts walking towards the camera again.
+
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass. The dog is looking directly at the camera.
+2. The camera then pans out to show the entire field of grass.
+3. The Corgi then starts to stand up.
+4. The dog then starts to walk towards the camera.
+5. The Corgi then stops and looks at the camera.
+6. The dog then starts to walk away from the camera.
+7. The Corgi then stops and looks at the camera.
+8. The dog then starts to walk towards the</s>
+Inference time (s): 0.00012612342834472656 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1. The video starts with a close-up of a Corgi lying on the grass.
+2. The Corgi then stands up and starts walking towards the camera.
+3. The Corgi then stops and looks at the camera.
+4. The Corgi then starts walking towards the camera again.
+5. The Corgi then stops and looks at the camera.
+6. The Corgi then starts walking towards the camera again.
+7. The Corgi then stops and looks at the camera.
+8. The Corgi then starts walking towards the camera again.</s>
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars and buses driving by.
+2. The video shows a man walking on the sidewalk.
+3. The video shows a man walking on the sidewalk.
+
+Inference time (s): 7.152557373046875e-05 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. A man is walking down a busy street with cars and buses passing by.
+2. The same man is seen walking down the street with a large basket on his head.
+
+Inference time (s): 7.152557373046875e-05 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars and buses driving by.
+2. A man is seen carrying a large basket on his head.
+3. The video captures the hustle and bustle of the city.
+
+Inference time (s): 7.152557373046875e-05 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars and buses driving by.
+2. A man is seen carrying a large basket on his head.
+3. The video captures the hustle and bustle of the city.
+
+Inference time (s): 7.152557373046875e-05 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars and buses driving by.
+2. The video shows a man carrying a large basket on his head.
+3. The video shows a man carrying a large basket on his head.
+
+Inference time (s): 7.152557373046875e-05 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video starts with a view of a busy street with cars and buses driving by.
+2. The scene then shifts to a man carrying a large basket on his head.
+3. The camera then pans to show a busy street with cars and buses driving by.
+4. The video then cuts to a man walking down the street with a large basket on his head.
+5. The camera then pans to show a busy street with cars and buses driving by.
+
+Inference time (s): 7.152557373046875e-05 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with cars and buses driving by.
+2. The video shows a man carrying a large basket on his head.
+3. The video shows a man walking on the sidewalk.
+4. The video shows a man walking on the sidewalk.
+
+Inference time (s): 7.152557373046875e-05 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video starts with a view of a busy street with cars and buses moving.
+2. The scene then shifts to a man carrying a large basket on his head.
+3. The camera then pans to show a group of people walking on the sidewalk.
+4. The video then cuts to a man walking on the sidewalk.
+5. The scene then shifts to show a man walking on the sidewalk.
+6. The camera then pans to show a group of people walking on the sidewalk.
+7. The video then cuts to a man walking on the</s>
+Inference time (s): 7.152557373046875e-05 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+The video shows a busy street with many people walking on the sidewalk. There are cars driving down the street and a white van parked on the side.
+
+Inference time (s): 7.152557373046875e-05 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+1. The video shows a busy street with many people walking on the sidewalk.
+2. The video shows a man wearing a yellow jacket walking on the sidewalk.
+3. The video shows a man wearing a black jacket walking on the sidewalk.
+
+Inference time (s): 7.152557373046875e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with cars.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A busy road with many cars and trucks.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with cars.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.  The road is filled with cars.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a highway.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a highway.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a highway.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a highway.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A police officer is driving down the street and there is a lot of cars on the road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A busy road with many cars and trucks.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with many cars.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1010
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A busy road with many cars and trucks.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A long line of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+200 Division is driving down the road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of vehicles are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A traffic jam of cars and trucks are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A traffic jam of cars is seen on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1002020
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A busy road with many cars and trucks.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video myvideo.mp4 
+1000 cars are driving down a road.
+
+Inference time (s): 0.00012564659118652344 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is looking at the camera.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A brown and white dog is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10s
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A small dog is running through a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A brown and white dog is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is walking through a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+100
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is looking at the camera.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little corgi is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is running through the grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.000125885009765625 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A busy street with cars and trucks driving by.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A man is talking on a cellphone.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on a street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+10
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+2 buses are driving down the street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+2 buses are driving down the street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A man is standing in the middle of a busy street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A man is walking down the street with a bunch of people around him.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.  The street is busy with cars and trucks.  The people are wearing coats and carrying backpacks.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+10
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on a street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on a street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.0001704692840576172 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with cars.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+101
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+101
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A police officer is driving down the road with a lot of cars behind him.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a highway.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+100
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A long line of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a busy road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A long line of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with many cars.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A white van is driving down the road with other vehicles.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+300 trucks are driving down the road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+3000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+100
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A busy road with many cars and trucks.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+100
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+100s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a busy road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00012040138244628906 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is looking at the camera.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little corgi dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little corgi is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10s
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A small dog is running through a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A brown and white dog is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is running through the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little corgi is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little corgi is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.00013637542724609375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A busy street with cars and trucks driving by.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are standing on the street and looking at a car.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are standing on the street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+(0
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+3 buses are driving down the street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+2 buses are driving down the street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are riding bikes and walking on the street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on a street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A man is carrying a bag and walking down the street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+(
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are standing on the street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A woman is walking down the street and looking at the camera.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are standing on the street and looking at a truck.
+
+Inference time (s): 0.00012612342834472656 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are standing on the street.
+
+Inference time (s): 0.00012612342834472656 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with cars.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with cars.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A group of cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A police officer is driving down the road and there is a lot of cars in front of him.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A police officer is walking down the street.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A police officer is walking down the street.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A police officer is walking down the street and there is a lot of cars on the road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000 cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000 cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with cars.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A white van with the word ORANGE on the side is driving down the road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with many cars.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a busy road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+100
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A busy road with many cars and trucks.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+10202020202020ug
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 0.00013637542724609375 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 0.00013637542724609375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is looking at the camera.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10s of the walls
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A dog is running through a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is running through the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little corgi is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10000000000000000000000
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1 corgi is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is looking at the camera.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little corgi is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1000000000000000000000000000000000020200000000000000000000000000000000000000000000000
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little corgi dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.00013065338134765625 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A busy street with cars and trucks driving by.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A man is talking on a cellphone.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on a street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+10
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+2 buses are driving down the street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+2 buses are driving down the street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
 
 
 
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+4 people are standing on the street and looking at a car.
 
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are standing on the street.
 
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
 
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
 
-jak zem jak m zem
-zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat jak zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat</s>zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat</s>zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat</s>zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat</s>zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat</s>zat zat zat zat zat zat zat uz uz uz uz uz uz uz zou zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat</s>zat
- zat
- zat
- zat
- uz
-3.
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
 
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down the street.
 
+Inference time (s): 0.00011992454528808594 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.  The street is busy with people.  The people are wearing a lot of different colors.  The people are wearing different colors.
 
-zat zat zat zat zat m
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.
-.
-.
-
-
-zou. wiel. wiel. zou. zou. zou. zou.
-wiel. wiel. wiel. wiel... d. d....
-.
-zou. zou. zou. zou. zou. zou. zou. zou. zou. uz. zou. zou. uz. uz. zou. uz.. zou. zou. zou. zou zou. zou....</s>uz. uz. zou. uz. uz. zou. uz. zou. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz</s>uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz uz uz uz uz uz uz uz uz uz. uz. uz uz. uz uz uz uz. uz.</s>zat uz uz. uz. uz. uz. uz. zat uz zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat zat Narod Narod Narod</s>zat. uz. uz. uz. zat. zat. zat. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz</s>zou. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. zou. uz. uz. uz. uz</s>uz. uz.
-
-uz. m. uz. uz. uz. m.
-
-
-
-
- in. uz. uz. uz. uz. m.
-
-
-uz uz uz uz. uz. uz. uz. uz. uz. uz.
-
-
-
-
-
-
-
-
-
-
-
-
-uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz.
-. uz. uz. uz. uz. uz. uz.
-.
-.
-. in. uz. uz</s>zou zou zou zou zou zou zou zou zou zou zou zou zou zou zou zat zat zat zat zat zat zat Narod Narod Narod Narod zou zou uz. uz. uz. uz. uz. uz. uz. uz. uz. uz</s>. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz. uz.</s>uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz uz. uz. uz. uz. uz. uz. uz. uz. uz.</s>. uz. uz uz uz. uz. uz. uz. uz. uz. uz. uz. in. in. in. m. uz. uz. uz. uz. uz. uz. uz. uz. in.</s>. m. in. uz. uz. uz. uz. Narod. wiel. wiel. wiel. wiel. wiel. wiel. wiel. in. wiel. uz. uz. Narod. wiel. uz. uz. wiel.</s>uz uz uz uz uz. uz. uz. uz. uz. uz. uz. uz.
-
-
-uz. uz. uz.
-.
-
+Inference time (s): 0.00011992454528808594 

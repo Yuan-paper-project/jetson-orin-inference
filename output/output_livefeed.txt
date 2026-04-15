@@ -1,204 +1,228 @@
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-A person is typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-A man is typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-A person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a desk.
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+1 man is sitting at a desk.
 
-Inference time (s): 0.0001366138458251953 
-000
+Inference time (s): 0.00014257431030273438 
+1
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+1 person is sitting in a chair.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a desk.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a desk.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a desk.
 
-Inference time (s): 0.0001366138458251953 
-1 person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a desk.
 
-Inference time (s): 0.0001366138458251953 
-1 person is using a computer.
+Inference time (s): 0.00014257431030273438 
+1 man is sitting in a chair.
 
-Inference time (s): 0.0001366138458251953 
-0000
+Inference time (s): 0.00014257431030273438 
+1
 
-Inference time (s): 0.0001366138458251953 
-2 hands are typing on a keyboard.
+Inference time (s): 0.00014257431030273438 
+2 people are sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-2 hands are on a keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a desk.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+1 person is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-1000
+Inference time (s): 0.00014257431030273438 
+1
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a desk.
 
-Inference time (s): 0.0001366138458251953 
-1 person is using a computer.
+Inference time (s): 0.00014257431030273438 
+1 person is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-00000
+Inference time (s): 0.00014257431030273438 
+1
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-1 person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a desk.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-1 person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-1 person is using a computer.
+Inference time (s): 0.00014257431030273438 
+1 person is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-0000010000000000000o 0
+Inference time (s): 0.00014257431030273438 
+1
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup and taking a sip.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a desk.
 
-Inference time (s): 0.0001366138458251953 
-1 person is using a computer.
+Inference time (s): 0.00014257431030273438 
+1 man is sitting in a chair.
 
-Inference time (s): 0.0001366138458251953 
-00000100000
+Inference time (s): 0.00014257431030273438 
+1
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+2 men are sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is sitting in a chair.
 
-Inference time (s): 0.0001366138458251953 
-A person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-A person is using a black keyboard.
+Inference time (s): 0.00014257431030273438 
+1 person is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-00000100000000000000000001010101010100000000000000000001010101000000000000000000010101
+Inference time (s): 0.00014257431030273438 
+20
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup and taking a sip.
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-A person is typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-A person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-A person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is sitting at a desk.
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a black keyboard.
+Inference time (s): 0.00014257431030273438 
+A man is sitting in a chair.
 
-Inference time (s): 0.0001366138458251953 
-000
+Inference time (s): 0.00014257431030273438 
+1
 
-Inference time (s): 0.0001366138458251953 
-1 person is typing on a computer.
+Inference time (s): 0.00014257431030273438 
+2 men are sitting at a table.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup and taking a sip.
 
-Inference time (s): 0.0001366138458251953 
-2 people are typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 
-Inference time (s): 0.0001366138458251953 
-A person is typing on a computer.
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
+
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
+
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
+
+Inference time (s): 0.00014257431030273438 
+1 person is holding a coffee cup.
+
+Inference time (s): 0.00014257431030273438 
+1000000000000000
+
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
+
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
+
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
+
+Inference time (s): 0.00014257431030273438 
+A man is holding a coffee cup.
 

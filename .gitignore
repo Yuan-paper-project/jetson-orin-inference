@@ -1,0 +1,31 @@
+# Dataset files
+*.arrow
+
+# Compiled cache / databases
+compiled_cache.db
+cache-*.arrow
+
+# Compiled binaries / objects
+tmp/*.o
+tmp/*.cu
+*.o
+*.so
+*.a
+
+# Colcon / ROS build artifacts
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment
+.env
+*.egg-info/

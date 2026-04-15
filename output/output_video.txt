@@ -4038,3 +4038,796 @@ Output for video 988047-hd_1920_1080_30fps.mp4
 A group of people are walking down a street.  The street is busy with people.  The people are wearing a lot of different colors.  The people are wearing different colors.
 
 Inference time (s): 0.00011992454528808594 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with cars.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with cars.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with cars.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A police officer is driving down the road with a lot of cars.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A police officer is driving down the road with his lights on.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A police officer is directing traffic on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from the perspective of a car on the road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A police officer is driving down the road and there are a lot of cars in the road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A long line of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+100
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</s>
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down the road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+100
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+100
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A busy road with many cars and trucks.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a busy road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from the side of a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+10
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A large group of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A bunch of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+The video is taken from a high angle looking down on a road with cars.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1020
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000 cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving down a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+1000s of cars are driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video myvideo.mp4 
+A long line of cars is driving on a road.
+
+Inference time (s): 8.320808410644531e-05 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is looking at the camera.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is walking through the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little corgi is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+1 corgi is looking at the camera.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of green grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute brown dog is standing in a field of grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is looking at the camera.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute little dog is standing in a field of grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is walking through the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+10
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A cute brown dog is standing in the grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is looking at the camera.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is looking at the camera.
+
+Inference time (s): 0.0001583099365234375 
+Output for video vecteezy_corgi-dog-runs-in-the-grass_4192119.mp4 
+A corgi is standing in a field of grass.
+
+Inference time (s): 0.0001583099365234375 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A busy street with cars and trucks driving by.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on a street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+10
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+10 people are walking on the street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A man is walking down the street and looking at the cars.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on a street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down a street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+(
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are standing on the street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on a street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking on the street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down the street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are walking down the street.
+
+Inference time (s): 0.00012493133544921875 
+Output for video 988047-hd_1920_1080_30fps.mp4 
+A group of people are standing on the street.
+
+Inference time (s): 0.00012493133544921875 
